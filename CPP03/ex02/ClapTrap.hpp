@@ -20,9 +20,9 @@ public:
     void attack(const std::string &target);
     void takeDamage(unsigned int amount);
     void beRepaired(unsigned int amount);
-    void setHit(int n);
-    void setEnergy(int n);
-    void setAttack(int n);
+    void setHit(unsigned int n);
+    void setEnergy(unsigned int n);
+    void setAttack(unsigned int n);
     std::string getName() const;
     unsigned int getHit() const;
     unsigned int getEnergy() const;

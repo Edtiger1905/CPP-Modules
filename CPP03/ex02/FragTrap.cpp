@@ -5,7 +5,7 @@ FragTrap::FragTrap(std::string name) : ClapTrap(name)
     _name = name, _HitPoints = 100, _EnergyPoints = 100, _AttackDamage = 30;
     std::cout << "FragTrap " << _name << " constructor has been called" << std::endl;
 }
-FragTrap::FragTrap(FragTrap &other) : ClapTrap(other)
+FragTrap::FragTrap(const FragTrap &other) : ClapTrap(other)
 {
     std::cout << "FragTrap " << _name << " copy constructor has been called" << std::endl;
 }

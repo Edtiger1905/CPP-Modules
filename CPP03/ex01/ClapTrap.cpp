@@ -45,13 +45,17 @@ unsigned int ClapTrap::getAttack() const
 {
     return (_AttackDamage);
 }
-void ClapTrap::setHit(int n)
+void ClapTrap::setHit(unsigned int n)
 {
     _HitPoints = n;
 }
-void ClapTrap::setEnergy(int n)
+void ClapTrap::setEnergy(unsigned int n)
 {
     _EnergyPoints = n;
+}
+void ClapTrap::setAttack(unsigned int n)
+{
+    _AttackDamage = n;
 }
 void ClapTrap::attack(const std::string &target)
 {
